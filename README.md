@@ -1,5 +1,4 @@
 # Semi-Automatic-Bottle-Labeling-Machine-
-# Semi-Automatic Bottle Labeling Machine
 
 ## Project Overview
 This project is a Semi-Automatic Bottle Labeling Machine developed as a Mechatronics Engineering mini project.
